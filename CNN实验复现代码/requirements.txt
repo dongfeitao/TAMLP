@@ -1,7 +1,0 @@
-# Python 3.9; install the matching PyTorch 1.13.1 wheel first (see README).
-numpy>=1.21,<1.25
-scipy>=1.9,<1.12
-Pillow>=9.1,<10
-PyWavelets>=1.4,<1.6
-matplotlib>=3.5,<3.8
-torch==1.13.1
