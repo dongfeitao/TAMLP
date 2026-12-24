@@ -1,0 +1,73 @@
+{
+  "self_root": "D:/Desktop/数据集/自采数据集",
+  "paderborn_root": "D:/Desktop/数据集/Paderborn（KAT）/PU",
+  "mapping": "metadata/specimen_mapping.csv",
+  "output": "outputs",
+  "cache": "cache",
+  "protocol_version": 3,
+  "seed": 42,
+  "sample_rate": 10240,
+  "window": 1024,
+  "channels": 4,
+  "header_rows": 5,
+  "target_speed": 1800,
+  "target_brake": 50,
+  "epochs": 100,
+  "candidate_epochs": 100,
+  "batch_size": 32,
+  "mlp_update_frequency": 5,
+  "benchmark_windows": 1024,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "scheduler_step": 10,
+  "scheduler_gamma": 0.5,
+  "attention_heads": 4,
+  "positional_encoding_base": 10000,
+  "dropout": 0.3,
+  "population": 50,
+  "generations": 100,
+  "candidate_evaluations": 5050,
+  "alpha": 0.8,
+  "theta": 0.3,
+  "bound": 0.3,
+  "width_penalty": 0.01,
+  "widths": [
+    64,
+    128,
+    256
+  ],
+  "hyperparameter_grid": {
+    "learning_rate": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003,
+      0.01
+    ],
+    "batch_size": [
+      8,
+      16,
+      32,
+      48,
+      64
+    ],
+    "weight_decay": [
+      1e-05,
+      0.0001
+    ]
+  },
+  "snr_db": [
+    0,
+    10,
+    20
+  ],
+  "noise_seed": 42,
+  "warmup_batches": 5,
+  "workers": 0,
+  "pretrain_width": 128,
+  "elite_count": 5,
+  "path_memory": 0.6,
+  "fs_tolerance_fraction": 0.02,
+  "duration_tolerance_s": 0.1,
+  "expected_unit": null
+}
